@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+pandas
+xmljson
+gTTS
+SQLAlchemy
+psycopg2-binary
+PyMySQL
+langdetect
+ipykernel
+openpyxl
